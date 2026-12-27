@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 MANTA WAVE</title>
+<meta name="claude:search" content="픽셀 컴퓨터 창 모양의 새해 랜덤 뽑기 팬 페이지. 파란 만타가오리가 있고, PICK! 버튼으로 문구를 뽑고 복사해 공유한다. 2027 MANTA WAVE, VINXEN 팬 가사 뽑기 스타일.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2/dist/galmuri.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:grid;place-items:center;padding:16px;background:#0d2140;font-family:'Galmuri11',monospace;color:#10203a;word-break:keep-all}
+.win{width:100%;max-width:440px;background:#c0c4cc;border:3px solid;border-color:#fff #46424f #46424f #fff;padding:4px}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:7px 8px;background:linear-gradient(90deg,#04246b,#1f8be0);color:#fff;font-weight:700}
+.x{background:#c0c4cc;color:#000;border:2px solid;border-color:#fff #46424f #46424f #fff;width:24px;height:22px;text-align:center;line-height:17px}
+main{padding:22px 14px 14px;text-align:center}
+svg{width:96px;height:auto;shape-rendering:crispEdges}
+h1{font-size:clamp(22px,7vw,32px);color:#0b3a8c;text-shadow:2px 2px #fff;margin:10px 0 8px}
+.sub{font-size:13px;color:#44505f;margin-bottom:18px}
+.box{background:#fbfdff;border:3px solid;border-color:#77727f #fff #fff #77727f;padding:12px}
+.in{border:2px dashed #b9d0ee;min-height:190px;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:16px}
+#line{font-size:18px;line-height:2;white-space:pre-line}
+#from{font-size:13px;color:#8a8f99}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+button{font:inherit;font-size:14px;padding:15px 4px;background:#c0c4cc;color:#10203a;border:3px solid;border-color:#fff #46424f #46424f #fff;cursor:pointer}
+button:active{border-color:#46424f #fff #fff #46424f}
+#share{background:#dcecff;color:#0b3a8c;font-weight:700}
+[hidden]{display:none!important}
+#status{font-size:14px;color:#0b3a8c}
+.busy #line{color:#56647a;font-size:15px;min-height:4em;display:flex;flex-direction:column;justify-content:center}
+#load{height:24px;background:#000;border:2px solid;border-color:#77727f #fff #fff #77727f;padding:3px}
+#fill{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#4f8ff0 0 9px,#000 9px 12px)}
+.busy+.btns{grid-template-columns:60%;justify-content:center}
+button:disabled{color:#5a6070;background:#b4b8c0;border-color:#77727f #fff #fff #77727f;cursor:wait}
+.btns:has(#share[hidden]){grid-template-columns:60%;justify-content:center}
+</style>
+</head>
+<body>
+<div class="win">
+  <div class="bar"><span>MANTA.EXE</span><span class="x" aria-hidden="true">×</span></div>
+  <main>
+    <svg viewBox="0 0 24 16" aria-hidden="true"><path fill="#1f6fe0" d="M7 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM7 1h1v1h-1zM16 1h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM0 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM23 9h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM11 12h1v1h-1zM12 12h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1z"/><path fill="#fff" d="M9 4h1v1h-1zM14 4h1v1h-1z"/></svg>
+    <h1>2027 MANTA WAVE</h1>
+    <p class="sub">2027년, 당신에게 밀려올 한 줄을 뽑아보세요.</p>
+    <div class="box"><div class="in" aria-live="polite"><p id="status" hidden>가사를 뽑는 중...</p><p id="line">PICK!을 눌러<br>올해의 한 줄을 뽑아보세요</p><p id="from"></p><div id="load" hidden><i id="fill"></i></div></div></div>
+    <div class="btns"><button id="pick">PICK!</button><button id="share" hidden>SHARE MY PICK</button></div>
+  </main>
+</div>
+<!-- ▼▼ 아래 예시를 지우고 한 줄에 하나씩 "가사-제목" 으로 붙여넣으세요 ▼▼ -->
+<script type="text/plain" id="lyrics">
+영원한 건 없어도 평생이라는 건 있어-FLYING HIGH WITH U
+넌 나를 더 나답게 밤을 더 밤답게 하는 그런 재주가 있었어-향기
+벚꽃이 피면 우리 벚꽃잎을 타고 만년설을 치우러 가자-눈송이
+내가 그대의 버드나무가 될게-버드나무
+큰 생각이 꼭 중요한 걸 잡아먹어요-선명
+사계절에 네가 전부다 겹쳐있었기에 나에게는 더 이상 계절이 없어-계절이 밉다가
+어둔 나의 밝은 그림자를 따라오는 널 난 사랑할 수밖에-Hug me
+사랑해 이 말 한마디로도 표현 안돼 그걸 대신 난 영원을 약속해 볼게-선악과
+만약 밝은 네가 흐려지만 네게 빌린 빛을 네 심장 안에다 풀게-It's ok
+구름 뒤에 숨은 태양은 안 보이는 거지 없는 게 아니잖아요-소용돌이
+내가 여기 있는 건 너 웃는 걸 보고 싶어서-BLUE MARBLE
+소중함을 알아차린 눈동자에 비친 날 담아-Wait
+너는 바다를 봤다지만 내 눈엔 어항-바다는 왜
+눈물 한 방울 안에 행복을 숨겨-바람
+내가 이룰 것이 꿈꾸는 미래보다 더 크기를-꽃봉오리
+사랑해 이 말 한마디가 하고 싶었어 난-i
+너는 알잖아 내가 뭐에 죽는지 또 사는지-텅
+내일의 내 마음은 덜 불안하길 바라봐-바래
+아직 별이 다 채 뜨지도 않았어-풍덩
+걱정 마 난 무너져도 오뚝이처럼 일어나-GUAP
+왜 사는지 이유는 몰라도 친구 가족 사랑 평화 네 단어를 이제 배워서-GO O O
+다 갖다버려 검은 내 마음도 빛으로-안녕!-!
+내 밤을 안아줘 아무 말도 말고서-안아줘
+가면 벗고 날개 펴고 Flying high-아쿠아리움 2021
+좋은 기억들만 담아서 난 다음 미래로 가-HERE
+나를 가만히 바라봐 줘 우울이란 놈이 찾아올 틈새도 없게-DP
+모두 원하고 내가 이룰 것은 많아 바텐더가 된 기분-가오리
+시린 이 마음의 겨울에 봄비가 와요-LALALA
+지구가 태양 한 바퀴를 감아 돌다가 실수로 너와 엉키면 좋겠어-눈
+매일 자기혐오에 빠져 쳐울다 이제야 나를 사랑하는 법을 조금 배웠어, uh, uh-타는 목마름으로
+사랑하며 살아가자 웬만하면 모두가 너를 사랑해 줄 테니깐-암순응
+way better then yesterday 확실히 밝아졌어-암순응
+아들은 잘할 거야 아무 생각 말고 집에 들고 오는 돈이 얼마일지 봐 봐-암순응
+내 성공이 좌절인 놈들은 배 아파해줘-암순응
+근데 꽃집에 너보다 예쁜 꽃이 없어서 좋은 꽃말을 추천받아, '변치 않는 사랑'-FLYING HIGH WITH U
+넌 나의 별 넌 나의 벗 네가 나의 사랑이란 것이 너무 기뻐-I can give you everything I got
+나의 전부가 돼버린 너에게 무엇을 내주어도 더 주고 싶어-I can give you everything I got
+내가 해내면 어떡할래요-SPARK
+네가 날 비웃고 병신같이 살 때 이뤄냈어 이게 꿈같다가도-LIT
+달보다도 빛나는 너의 광채를 바라보다가 눈이 멀어버려도 난 좋아-One More Night
+사랑해 백번 들을래 입 한번 맞출래-한번더!
+그대요 어떻게 행복이 그리 쉬워요 별 거 아닌거로 자꾸 행복하다 해줘요-TIME FLY
+종이든 철이 든 결국 한 장 차이 결국 마음먹기 달렸네 이건 꿈같아-HEART PUMPING
+겨울이 나무의 옷을 먹고 꽃으로 용서를 빌어댈 거야-나무의 옷
+나의 방은 파란 별이 가득 채웠네 나의 맘은 너 하나로 가득 채웠네-DARK MOON
+하얀 빛이 나는 너의 뒤에 피가 몇 방울씩 떨어지네 내가 붙들어 멈출게-ROUND
+삶의 마지막 사랑은 너로 정했으니깐-ROUND
+내 모서리 같던 선들을 다 지워놨으니깐-MAGNET
+무한의 속도를 갖고 싶어 저 별이 마르지 않는-무한의 너
+말보다 큰 사랑으로 너를 안을게-달라서
+원하는 대로 되는 게 어찌 보면 기적이니깐-10
+단 한 번도 널 사랑하지 않은 적 이 없어-흔적
+Thanks to me 매일 백번은 행복-SOMMELIER
+뒤 돌아 날볼 때 눈이 따뜻하길 봄 처럼-1LD
+노을이 져도 여전히 빛나는 니가 좋아보여-노을
+너의 낙하산이 고장났나 보네 내 걸 가져가-낙하산
+그대는 나의 어둠 속에 별 같애-별
+I'm ok 걱정 마 괜찮아-IMOK
+행복이란 무엇일까 그것은 어디에도 없으며 동시에 어디에나 있구나-바코드
+삶이란 흐르는 오케스트라 우리는 마에스트로-바코드
+그녀는 나의 첫인상이 그늘이었대 근데 이제 밝은 해가 와서 shining bright
+난 밤낮 너만 생각해 너만 비어도 초라해-정
+해 뜨기 전이 가장 어둡다는데 이제야 해가 뜰 시간이네 그래-HERE
+</script>
+<!-- ▲▲ 여기까지 ▲▲ -->
+<script>
+// 위의 lyrics 칸을 읽어요. 첫 번째 '-' 앞은 가사, 뒤는 제목
+const PICKS = document.getElementById('lyrics').textContent.split('\n')
+  .map(l => l.trim()).filter(Boolean)
+  .map(l => { const i = l.indexOf('-'); return i < 0 ? {text:l, from:''} : {text:l.slice(0,i).trim(), from:l.slice(i+1).trim()}; });
+const $ = id => document.getElementById(id);
+let cur = -1;
+let busy = false;
+const box = document.querySelector('.box');
+$('pick').onclick = () => {
+  if (busy) return;
+  busy = true;
+  let n;
+  do n = Math.floor(Math.random()*PICKS.length); while (PICKS.length > 1 && n === cur);
+  box.classList.add('busy');
+  $('status').hidden = $('load').hidden = false;
+  $('from').hidden = $('share').hidden = true;
+  $('pick').disabled = true;
+  $('pick').textContent = '뽑는 중...';
+  const start = Date.now(), DUR = 2600;
+  let i = 0;
+  const timer = setInterval(() => {
+    const p = Math.min((Date.now() - start) / DUR, 1);
+    $('line').textContent = PICKS[i++ % PICKS.length].text;
+    $('fill').style.width = p * 100 + '%';
+    if (p < 1) return;
+    clearInterval(timer);
+    cur = n; busy = false;
+    box.classList.remove('busy');
+    $('status').hidden = $('load').hidden = true;
+    $('from').hidden = $('share').hidden = false;
+    $('line').textContent = PICKS[n].text;
+    $('from').textContent = PICKS[n].from ? '- ' + PICKS[n].from + ' -' : '';
+    $('pick').disabled = false;
+    $('pick').textContent = 'PICK!';
+    $('share').textContent = 'SHARE MY PICK';
+  }, 90);
+};
+$('share').onclick = async () => {
+  if (cur < 0) { $('pick').onclick(); return; }
+const t = '[2027 MANTA WAVE]\n' + PICKS[cur].text + '\n- ' + PICKS[cur].from + ' -\n\n' + location.href.split(/[?#]/)[0];
+  try { await navigator.share({text:t}); return; } catch(e) { if (e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(t); $('share').textContent = '복사 완료!'; }
+  catch(e) { $('share').textContent = '길게 눌러 복사'; }
+};
+</script>
+</body>
+</html>
